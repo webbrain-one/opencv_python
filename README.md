@@ -1,3 +1,5 @@
+
+
 # OpencvPython
 
 Algoritmos de PDI (Processamento Digital de Imagens) com Tesseract-OCR & Opencv em Python, para reconhecimento de identificação de Placas em Imagens/Vídeos de veículos.
@@ -13,7 +15,7 @@ Artigo Sobre : https://drive.google.com/file/d/1zAbVSl-AKDLUeEcDhEHDRGX9bqK-2CRF
 LINUX = É preciso instalar a lib tesseract 
 ``sudo apt install tesseract ``
 
-WINDOWS = Informa o caminho da instalcao 
+WINDOWS = Configure o caminho do executável do Tesseract no script: pytesseract.pytesseract.tesseract_cmd = r'C:\Program Files\Tesseract-OCR\tesseract.exe'
 
 Observação: No caso do Video dispnibilizado da apresentação do Reconhecimento, foram utilizados apenas os Scripts "EncontrarPlaca" e "EncontrarPlacaHD", que se diferenciam apenas a entrada que no caso são videos 480p e 720p. 
 
